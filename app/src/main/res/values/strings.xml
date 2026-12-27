@@ -77,6 +77,9 @@
     <string name="settings_about">About</string>
     <string name="about_version">Version %1$s</string>
     <string name="about_desc">Folio is a private, locked photo viewer. No internet access, no tracking, and no file copies. Photos are viewed directly from your device and memory caches are cleared when the session ends.</string>
+    <string name="about_github_title">GitHub</string>
+    <string name="about_github_url_display">github.com/brouzb/folio</string>
+    <string name="about_github_url">https://github.com/brouzb/folio</string>
 
     <!-- Onboarding -->
     <string name="onboarding_title">Setup Status</string>

@@ -1,10 +1,12 @@
 /**
  * Settings screen displaying grouped preferences for theme, timer, security, DND shield, and about info.
- * Includes one-tap Device Admin deactivation for smooth uninstalls and live permission checks on resume.
+ * Includes one-tap Device Admin deactivation for smooth uninstalls, GitHub link, and live permission checks.
  */
 package com.folio.app.ui.settings
 
 import android.app.Activity
+import android.content.Intent
+import android.net.Uri
 import android.widget.Toast
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -12,14 +14,17 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -268,19 +273,52 @@ fun SettingsScreen(
 
             // About
             item {
+                val githubUrl = stringResource(R.string.about_github_url)
                 SectionHeader(stringResource(R.string.settings_about))
-                IosCard {
+                IosCard(contentPadding = 0.dp) {
                     Column {
-                        Text(
-                            text = stringResource(R.string.about_version, BuildConfig.VERSION_NAME),
-                            style = MaterialTheme.typography.titleMedium,
-                            color = extendedColors.textPrimary
+                        Column(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(16.dp)
+                        ) {
+                            Text(
+                                text = stringResource(R.string.about_version, BuildConfig.VERSION_NAME),
+                                style = MaterialTheme.typography.titleMedium,
+                                color = extendedColors.textPrimary
+                            )
+                            Spacer(modifier = Modifier.height(4.dp))
+                            Text(
+                                text = stringResource(R.string.about_desc),
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = extendedColors.textSecondary
+                            )
+                        }
+                        HorizontalDivider(
+                            modifier = Modifier.padding(start = 16.dp),
+                            thickness = 0.5.dp,
+                            color = extendedColors.separator
                         )
-                        Spacer(modifier = Modifier.height(4.dp))
-                        Text(
-                            text = stringResource(R.string.about_desc),
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = extendedColors.textSecondary
+                        StatusRow(
+                            title = stringResource(R.string.about_github_title),
+                            subtitle = stringResource(R.string.about_github_url_display),
+                            showChevron = true,
+                            showDivider = false,
+                            onClick = {
+                                try {
+                                    val intent = Intent(
+                                        Intent.ACTION_VIEW,
+                                        Uri.parse(githubUrl)
+                                    ).apply {
+                                        if (context !is Activity) {
+                                            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                                        }
+                                    }
+                                    context.startActivity(intent)
+                                } catch (_: Exception) {
+                                    Toast.makeText(context, githubUrl, Toast.LENGTH_LONG).show()
+                                }
+                            }
                         )
                     }
                 }
