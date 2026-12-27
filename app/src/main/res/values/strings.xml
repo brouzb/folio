@@ -1,0 +1,121 @@
+<resources>
+    <string name="app_name">Folio</string>
+    <string name="app_display_name">Folio</string>
+    <string name="app_full_name">Folio – Private Photo Viewer</string>
+    <string name="home_subtitle">Hand your phone to anyone without worrying about snooping.</string>
+    <string name="select_photos_btn">Select Photos</string>
+    <string name="select_photos_hint">Or share photos directly from any gallery app.</string>
+
+    <!-- System Security Status -->
+    <string name="system_security_status">Security Setup</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_needs_setup">Setup Recommended</string>
+    <string name="home_setup_incomplete_banner">Complete security setup so your phone locks automatically if a guest tries to exit.</string>
+    <string name="device_admin_title">Device Admin</string>
+    <string name="device_admin_desc">Folio only uses this to lock your screen.</string>
+    <string name="screen_pinning_title">App Pinning</string>
+    <string name="screen_pinning_desc">Keeps Folio locked on screen until unpinned.</string>
+    <string name="screen_pinning_tap_to_configure">Tap to check system app pinning</string>
+    <string name="screen_lock_title">Screen Lock</string>
+    <string name="screen_lock_desc">Protects your phone with fingerprint, face unlock, or PIN.</string>
+    <string name="status_active">Active</string>
+    <string name="status_inactive">Off</string>
+    <string name="status_enabled">Enabled</string>
+    <string name="status_disabled">Disabled</string>
+
+    <!-- How it works -->
+    <string name="how_it_works_title">How It Works</string>
+    <string name="step_1_title">1. Select Photos</string>
+    <string name="step_1_desc">Tap Select Photos above, or pick photos in Google Photos, Samsung Gallery, or Files.</string>
+    <string name="step_2_title">2. Tap Share</string>
+    <string name="step_2_desc">Tap the Share button and choose Folio from the share sheet.</string>
+    <string name="step_3_title">3. Hand Over Phone</string>
+    <string name="step_3_desc">Hand your phone to your guest. If they try to leave, the phone locks instantly.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="theme_title">Theme</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_system">System</string>
+
+    <string name="settings_security_timer">Security &amp; Timer</string>
+    <string name="session_timer_title">Session Duration</string>
+    <string name="session_timer_format">%1$d min</string>
+    <string name="keep_screen_on_title">Keep Screen On</string>
+    <string name="keep_screen_on_desc">Prevents display timeout while a guest views photos.</string>
+    <string name="block_screenshots_title">Block Screenshots &amp; Recents</string>
+    <string name="block_screenshots_desc">Blocks screenshots and hides photos from recent app previews.</string>
+    <string name="hide_notifications_title">Hide Notifications</string>
+    <string name="hide_notifications_desc">Silences banners from messaging and SMS apps while viewing photos.</string>
+    <string name="hide_notifications_needs_access">Tap to grant Do Not Disturb access to hide notification banners.</string>
+    <string name="show_remaining_time_title">Show Remaining Time</string>
+    <string name="show_remaining_time_desc">Shows a countdown timer inside the photo counter pill.</string>
+
+    <string name="settings_setup_status">Setup Status</string>
+    <string name="settings_setup_status_desc">Review device permissions and pinning configuration.</string>
+    <string name="deactivate_admin_title">Deactivate Device Admin</string>
+    <string name="deactivate_admin_desc">Turn off screen-lock admin access so you can uninstall Folio easily.</string>
+    <string name="deactivate_admin_dialog_title">Deactivate Device Admin?</string>
+    <string name="deactivate_admin_dialog_body">Folio will no longer be able to lock your screen automatically if a guest tries to exit. You can turn it back on anytime in Setup Status.</string>
+    <string name="deactivate_admin_confirm">Deactivate</string>
+    <string name="deactivate_admin_done">Device Admin deactivated. You can now uninstall Folio normally.</string>
+    <string name="backup_pin_title">In-App Backup PIN</string>
+    <string name="backup_pin_desc">Used if your device does not have a screen lock configured.</string>
+    <string name="backup_pin_set">Change PIN</string>
+    <string name="backup_pin_unset">Set PIN</string>
+    <string name="backup_pin_configured">Backup PIN is active</string>
+    <string name="backup_pin_not_set">No backup PIN set</string>
+    <string name="enter_new_pin">Enter 4–6 digit PIN</string>
+    <string name="confirm_new_pin">Confirm PIN</string>
+    <string name="pin_mismatch">PINs do not match</string>
+    <string name="pin_too_short">PIN must be at least 4 digits</string>
+    <string name="pin_saved_success">PIN saved</string>
+    <string name="remove_pin">Remove PIN</string>
+
+    <string name="settings_about">About</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_desc">Folio is a private, locked photo viewer. No internet access, no tracking, and no file copies. Photos are viewed directly from your device and memory caches are cleared when the session ends.</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Setup Status</string>
+    <string name="onboarding_subtitle">Complete these steps to ensure your phone locks if a guest tries to exit.</string>
+    <string name="onboarding_step1_title">1. Device Admin</string>
+    <string name="onboarding_step1_desc">Folio only uses this to lock your screen.</string>
+    <string name="onboarding_step1_btn">Turn on Device Admin</string>
+    <string name="onboarding_step2_title">2. Screen Pinning</string>
+    <string name="onboarding_step2_desc">Keeps Folio locked on screen so guests cannot switch apps or open notifications.</string>
+    <string name="onboarding_step2_instructions">Pixel / Stock: Settings &gt; Security &amp; privacy &gt; More security &amp; privacy &gt; App pinning\nSamsung: Settings &gt; Security and privacy &gt; More security settings &gt; Pin windows\n\nAlways enable \"Ask for PIN/lock before unpinning\".</string>
+    <string name="onboarding_step2_btn">Open Security Settings</string>
+    <string name="onboarding_step2_note">Menu names vary by manufacturer.</string>
+    <string name="onboarding_step3_title">3. Screen Lock</string>
+    <string name="onboarding_step3_desc">Ensures your device is protected by fingerprint, face unlock, PIN, or pattern when locked.</string>
+    <string name="onboarding_step3_btn">Set Up Screen Lock</string>
+    <string name="onboarding_step4_title">4. Hide Notifications (Optional)</string>
+    <string name="onboarding_step4_desc">Temporarily turns on Do Not Disturb during guest sessions so Telegram, SMS, and other banners stay hidden. Folio cannot read your notifications and restores your previous setting automatically.</string>
+    <string name="onboarding_step4_btn">Grant Do Not Disturb Access</string>
+    <string name="onboarding_all_ready">All security protections configured</string>
+    <string name="settings_open_failed">Unable to open system settings on this device.</string>
+
+    <!-- Viewer -->
+    <string name="page_indicator_format">%1$d of %2$d</string>
+    <string name="exit_guest_mode">Exit Folio</string>
+    <string name="auth_prompt_title">Unlock Folio</string>
+    <string name="auth_prompt_subtitle">Authenticate to exit guest mode</string>
+    <string name="auth_prompt_cancel">Cancel</string>
+    <string name="admin_warning_banner">Device Admin is off. Phone cannot automatically lock if guest exits.</string>
+    <string name="enter_pin_title">Enter Backup PIN</string>
+    <string name="enter_pin_prompt">Enter your backup PIN to unlock your phone</string>
+    <string name="pin_incorrect">Incorrect PIN. Try again.</string>
+    <string name="pin_locked_out">Too many attempts. Try again in %1$ds.</string>
+    <string name="photo_load_failed">Unable to load this photo.</string>
+    <string name="dialog_confirm">Confirm</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <!-- Receiver & Common -->
+    <string name="preparing_photos">Preparing photos…</string>
+    <string name="no_photos_received">No photos were received.</string>
+    <string name="close">Close</string>
+    <string name="navigate_back">Back</string>
+</resources>

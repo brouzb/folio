@@ -1,0 +1,36 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Signing keys & local release outputs
+*.jks
+*.keystore
+*.p12
+*.pem
+*.idsig
+telegram-release/
+
+# Local backups & scripts
+_backup/
+
+# Gradle & local machine configs
+.gradle/
+build/
+app/build/
+local.properties
+gradle/gradle-daemon-jvm.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+.navigation/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
