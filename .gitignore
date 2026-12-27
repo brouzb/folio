@@ -34,3 +34,7 @@ captures/
 Thumbs.db
 *.log
 *.tmp
+
+# Internal development helper files
+ALL_CODE.txt
+FILE_MAP.md
